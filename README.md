@@ -4,6 +4,7 @@
 
 Aplikacja Flask do pobierania filmów z YouTube za pomocą `yt-dlp`.
 
+cos tam
 ## Przygotowanie środowiska
 
 ### Zainstaluj zależności
